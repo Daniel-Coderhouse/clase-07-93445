@@ -1,0 +1,15 @@
+.card {
+    border: 1px solid white;
+    background-color: yellow;
+    color: black;
+    padding: 10px;
+    box-sizing: border-box;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+}
